@@ -1,0 +1,28 @@
+/* 全局基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #333;
+  background: #f5f5f5;
+}
+
+a {
+  color: #4fc08d;
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
